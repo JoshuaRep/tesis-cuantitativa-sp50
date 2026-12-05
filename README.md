@@ -1,1 +1,1 @@
-# tesis-cuantitativa-sp50
+# tesis-cuantitativa-sp500
